@@ -1,0 +1,38 @@
+# ==========================================
+# Standard gitignore for wp-content/
+# ==========================================
+
+# Ignore user uploads and backups
+/uploads/
+/blogs.dir/
+/upgrade/
+/backups/
+
+# Ignore system-generated and caching directories
+/cache/
+/wphb-cache/
+/minify/
+/*.log
+
+# Ignore core translation files (managed by WP updates)
+/languages/
+
+# Ignore all plugins by default
+/plugins/*
+# Exception: Track your specific custom plugin(s)
+!/plugins/my-custom-plugin/
+
+# Ignore all themes by default
+/themes/*
+
+
+# Exception: Keep default WordPress themes ignored to avoid clutter
+!/themes/twenty*/
+
+# Ignore development dependencies inside custom folders
+**/node_modules/
+**/bower_components/
+
+# Ignore OS-specific clutter
+.DS_Store
+Thumbs.db
